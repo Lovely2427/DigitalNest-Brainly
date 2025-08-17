@@ -1,0 +1,1 @@
+export const BACKEND_URL="https://brainlybackend-7fcv.onrender.com"
